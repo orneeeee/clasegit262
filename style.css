@@ -1,0 +1,41 @@
+body {
+  font-family: "Snowburst One", sans-serif;
+  background: linear-gradient(135deg, #ffd6e8, #ffeef7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.contenedor {
+  background-color: white;
+  padding: 30px;
+  border-radius: 25px;
+  box-shadow: 0 8px 20px rgba(255, 182, 193, 0.4);
+  width: 350px;
+  text-align: center;
+}
+
+h1 {
+  color: #ff69b4;
+  margin-bottom: 20px;
+  font-size: 28px;
+}
+
+.alumno {
+  background-color: #fff0f6;
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 15px;
+  transition: transform 0.2s ease;
+}
+
+.alumno:hover {
+  transform: scale(1.03);
+  background-color: #ffe4f0;
+}
+
+.alumno strong {
+  color: #d63384;
+}
